@@ -1,0 +1,6 @@
+{
+  "name": "Hits of Udit Narayan",
+  "description": "A nostalgic 90s Bollywood interactive musical experience celebrating the golden hits of Udit Narayan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
